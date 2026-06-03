@@ -1,0 +1,4 @@
+# application.properties
+spring.r2dbc.url=r2dbc:postgresql://localhost:5432/transactiondb
+spring.r2dbc.username=postgres
+spring.r2dbc.password=secret
